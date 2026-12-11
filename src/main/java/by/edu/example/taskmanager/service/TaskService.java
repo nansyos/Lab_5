@@ -37,6 +37,7 @@ public class TaskService {
         }
 
         log.debug("Creating task");
+        System.out.println("negative test");
         String normalizedTitle = title.trim();
         String normalizedDescription = description == null ? "" : description.trim();
         TaskPriority effectivePriority = priority == null ? TaskPriority.NORMAL : priority;
